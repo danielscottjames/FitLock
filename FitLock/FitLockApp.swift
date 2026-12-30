@@ -13,6 +13,13 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
 struct FitLockApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     @StateObject private var model = AppModel()
+
+    init() {
+        UserDefaults.standard.register(defaults: [
+            SessionBackgroundKeeper.preferenceKey: SessionBackgroundKeeper.enabledByDefault
+        ])
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()

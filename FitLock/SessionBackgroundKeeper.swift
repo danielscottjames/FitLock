@@ -8,6 +8,7 @@ import UIKit
 final class SessionBackgroundKeeper {
     static let shared = SessionBackgroundKeeper()
     static let preferenceKey = "FitLock.experimentalBackgroundAudio"
+    static let enabledByDefault = true
     private var player: AVAudioPlayer?
     private var deadlineTask: Task<Void, Never>?
     private var sessionID: String?

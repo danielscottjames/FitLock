@@ -21,7 +21,7 @@ struct ContentView: View {
     @State private var showDetails = false
     @State private var reduction: CreditKind?
     @State private var confirmCalorieIncrease = false
-    @AppStorage("FitLock.experimentalBackgroundAudio") private var backgroundAudio = false
+    @AppStorage(SessionBackgroundKeeper.preferenceKey) private var backgroundAudio = SessionBackgroundKeeper.enabledByDefault
     private let refreshTimer = Timer.publish(every: 5, on: .main, in: .common).autoconnect()
 
     var body: some View {
