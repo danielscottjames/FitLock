@@ -1,0 +1,5 @@
+// Override the bundle ID and development team in Local.xcconfig.
+FITLOCK_BUNDLE_ID = com.example.FitLock
+#include? "Local.xcconfig"
+
+FITLOCK_APP_GROUP = group.$(FITLOCK_BUNDLE_ID)

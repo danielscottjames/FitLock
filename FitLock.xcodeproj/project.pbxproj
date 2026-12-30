@@ -1,0 +1,873 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F170000000000000000d0000 /* FitLockMonitor.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F17000000000000000030000 /* FitLockMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F170000000000000000d0001 /* FitLockShield.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F17000000000000000030001 /* FitLockShield.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F170000000000000000d0002 /* FitLockAction.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F17000000000000000030002 /* FitLockAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F1800000000000000000000d /* FitLockLiveActivity.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F18000000000000000000003 /* FitLockLiveActivity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F170000000000000000b0000 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65CF6C9D3051046000D039DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F17000000000000000020000;
+			remoteInfo = FitLockMonitor;
+		};
+		F170000000000000000b0001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65CF6C9D3051046000D039DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F17000000000000000020001;
+			remoteInfo = FitLockShield;
+		};
+		F170000000000000000b0002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65CF6C9D3051046000D039DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F17000000000000000020002;
+			remoteInfo = FitLockAction;
+		};
+		F1800000000000000000000b /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 65CF6C9D3051046000D039DD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F18000000000000000000007;
+			remoteInfo = FitLockLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F170000000000000000e0000 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F170000000000000000d0000 /* FitLockMonitor.appex in Embed App Extensions */,
+				F170000000000000000d0001 /* FitLockShield.appex in Embed App Extensions */,
+				F170000000000000000d0002 /* FitLockAction.appex in Embed App Extensions */,
+				F1800000000000000000000d /* FitLockLiveActivity.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F19000000000000000000001 /* FitLock.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configuration/FitLock.xcconfig; sourceTree = "<group>"; };
+		65CF6CA53051046000D039DD /* FitLock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitLock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F17000000000000000030000 /* FitLockMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = FitLockMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F17000000000000000030001 /* FitLockShield.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = FitLockShield.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F17000000000000000030002 /* FitLockAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = FitLockAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F18000000000000000000003 /* FitLockLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = FitLockLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		65CF6CA73051046000D039DD /* FitLock */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitLock;
+			sourceTree = "<group>";
+		};
+		F17000000000000000010000 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F17000000000000000040000 /* FitLockMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitLockMonitor;
+			sourceTree = "<group>";
+		};
+		F17000000000000000040001 /* FitLockShield */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitLockShield;
+			sourceTree = "<group>";
+		};
+		F17000000000000000040002 /* FitLockAction */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitLockAction;
+			sourceTree = "<group>";
+		};
+		F18000000000000000000001 /* LiveActivitySupport */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LiveActivitySupport;
+			sourceTree = "<group>";
+		};
+		F18000000000000000000002 /* FitLockLiveActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitLockLiveActivity;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		65CF6CA23051046000D039DD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000060000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000060001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000060002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F18000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		65CF6C9C3051046000D039DD = {
+			isa = PBXGroup;
+			children = (
+				F19000000000000000000001 /* FitLock.xcconfig */,
+				65CF6CA73051046000D039DD /* FitLock */,
+				F18000000000000000000001 /* LiveActivitySupport */,
+				F18000000000000000000002 /* FitLockLiveActivity */,
+				F17000000000000000010000 /* Shared */,
+				F17000000000000000040000 /* FitLockMonitor */,
+				F17000000000000000040001 /* FitLockShield */,
+				F17000000000000000040002 /* FitLockAction */,
+				65CF6CA63051046000D039DD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		65CF6CA63051046000D039DD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				65CF6CA53051046000D039DD /* FitLock.app */,
+				F18000000000000000000003 /* FitLockLiveActivity.appex */,
+				F17000000000000000030000 /* FitLockMonitor.appex */,
+				F17000000000000000030001 /* FitLockShield.appex */,
+				F17000000000000000030002 /* FitLockAction.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		65CF6CA43051046000D039DD /* FitLock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65CF6CB03051046100D039DD /* Build configuration list for PBXNativeTarget "FitLock" */;
+			buildPhases = (
+				65CF6CA13051046000D039DD /* Sources */,
+				65CF6CA23051046000D039DD /* Frameworks */,
+				65CF6CA33051046000D039DD /* Resources */,
+				F170000000000000000e0000 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F170000000000000000c0000 /* PBXTargetDependency */,
+				F170000000000000000c0001 /* PBXTargetDependency */,
+				F170000000000000000c0002 /* PBXTargetDependency */,
+				F1800000000000000000000c /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				65CF6CA73051046000D039DD /* FitLock */,
+				F17000000000000000010000 /* Shared */,
+				F18000000000000000000001 /* LiveActivitySupport */,
+			);
+			name = FitLock;
+			packageProductDependencies = (
+			);
+			productName = FitLock;
+			productReference = 65CF6CA53051046000D039DD /* FitLock.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F17000000000000000020000 /* FitLockMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F17000000000000000080000 /* Build configuration list for PBXNativeTarget "FitLockMonitor" */;
+			buildPhases = (
+				F17000000000000000050000 /* Sources */,
+				F17000000000000000060000 /* Frameworks */,
+				F17000000000000000070000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F17000000000000000010000 /* Shared */,
+				F17000000000000000040000 /* FitLockMonitor */,
+			);
+			name = FitLockMonitor;
+			productName = FitLockMonitor;
+			productReference = F17000000000000000030000 /* FitLockMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F17000000000000000020001 /* FitLockShield */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F17000000000000000080001 /* Build configuration list for PBXNativeTarget "FitLockShield" */;
+			buildPhases = (
+				F17000000000000000050001 /* Sources */,
+				F17000000000000000060001 /* Frameworks */,
+				F17000000000000000070001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F17000000000000000010000 /* Shared */,
+				F17000000000000000040001 /* FitLockShield */,
+			);
+			name = FitLockShield;
+			productName = FitLockShield;
+			productReference = F17000000000000000030001 /* FitLockShield.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F17000000000000000020002 /* FitLockAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F17000000000000000080002 /* Build configuration list for PBXNativeTarget "FitLockAction" */;
+			buildPhases = (
+				F17000000000000000050002 /* Sources */,
+				F17000000000000000060002 /* Frameworks */,
+				F17000000000000000070002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F17000000000000000010000 /* Shared */,
+				F17000000000000000040002 /* FitLockAction */,
+			);
+			name = FitLockAction;
+			productName = FitLockAction;
+			productReference = F17000000000000000030002 /* FitLockAction.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F18000000000000000000007 /* FitLockLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F18000000000000000000008 /* Build configuration list for PBXNativeTarget "FitLockLiveActivity" */;
+			buildPhases = (
+				F18000000000000000000004 /* Sources */,
+				F18000000000000000000005 /* Frameworks */,
+				F18000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F17000000000000000010000 /* Shared */,
+				F18000000000000000000001 /* LiveActivitySupport */,
+				F18000000000000000000002 /* FitLockLiveActivity */,
+			);
+			name = FitLockLiveActivity;
+			productName = FitLockLiveActivity;
+			productReference = F18000000000000000000003 /* FitLockLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		65CF6C9D3051046000D039DD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					65CF6CA43051046000D039DD = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = 65CF6CA03051046000D039DD /* Build configuration list for PBXProject "FitLock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 65CF6C9C3051046000D039DD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 65CF6CA63051046000D039DD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				65CF6CA43051046000D039DD /* FitLock */,
+				F18000000000000000000007 /* FitLockLiveActivity */,
+				F17000000000000000020000 /* FitLockMonitor */,
+				F17000000000000000020001 /* FitLockShield */,
+				F17000000000000000020002 /* FitLockAction */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		65CF6CA33051046000D039DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000070000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000070001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000070002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F18000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		65CF6CA13051046000D039DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000050000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000050001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F17000000000000000050002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F18000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F170000000000000000c0000 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F17000000000000000020000 /* FitLockMonitor */;
+			targetProxy = F170000000000000000b0000 /* PBXContainerItemProxy */;
+		};
+		F170000000000000000c0001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F17000000000000000020001 /* FitLockShield */;
+			targetProxy = F170000000000000000b0001 /* PBXContainerItemProxy */;
+		};
+		F170000000000000000c0002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F17000000000000000020002 /* FitLockAction */;
+			targetProxy = F170000000000000000b0002 /* PBXContainerItemProxy */;
+		};
+		F1800000000000000000000c /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F18000000000000000000007 /* FitLockLiveActivity */;
+			targetProxy = F1800000000000000000000b /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		65CF6CAE3051046100D039DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F19000000000000000000001 /* FitLock.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		65CF6CAF3051046100D039DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F19000000000000000000001 /* FitLock.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		65CF6CB13051046100D039DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Configuration/FitLock.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLock-Info.plist";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "FitLock reads active calories and stand hours to turn your movement into screen time credits.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		65CF6CB23051046100D039DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Configuration/FitLock.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLock-Info.plist";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "FitLock reads active calories and stand hours to turn your movement into screen time credits.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F17000000000000000090000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockMonitor-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockMonitor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F17000000000000000090001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockShield-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockShield";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F17000000000000000090002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockAction-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockAction";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F170000000000000000a0000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockMonitor-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockMonitor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F170000000000000000a0001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockShield-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockShield";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F170000000000000000a0002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockAction-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockAction";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F18000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockLiveActivity-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockLiveActivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1800000000000000000000a /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/Extensions.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/FitLockLiveActivity-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITLOCK_BUNDLE_ID).FitLockLiveActivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		65CF6CA03051046000D039DD /* Build configuration list for PBXProject "FitLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65CF6CAE3051046100D039DD /* Debug */,
+				65CF6CAF3051046100D039DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		65CF6CB03051046100D039DD /* Build configuration list for PBXNativeTarget "FitLock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65CF6CB13051046100D039DD /* Debug */,
+				65CF6CB23051046100D039DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F17000000000000000080000 /* Build configuration list for PBXNativeTarget "FitLockMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F17000000000000000090000 /* Debug */,
+				F170000000000000000a0000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F17000000000000000080001 /* Build configuration list for PBXNativeTarget "FitLockShield" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F17000000000000000090001 /* Debug */,
+				F170000000000000000a0001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F17000000000000000080002 /* Build configuration list for PBXNativeTarget "FitLockAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F17000000000000000090002 /* Debug */,
+				F170000000000000000a0002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F18000000000000000000008 /* Build configuration list for PBXNativeTarget "FitLockLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F18000000000000000000009 /* Debug */,
+				F1800000000000000000000a /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 65CF6C9D3051046000D039DD /* Project object */;
+}

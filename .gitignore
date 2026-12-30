@@ -1,0 +1,27 @@
+/build/
+/.build/
+/DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Local signing settings, provisioning, and credentials
+/Configuration/Local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.cer
+*.pem
+*.key
+.env
+.env.*
+
+# Private device data and build artifacts
+LocalReturnAssociations.json
+wallet.json
+wallet.lock
+*.xcarchive
+*.xcresult
+*.ipa
+*.log
